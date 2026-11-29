@@ -1,1 +1,15 @@
 @import "tailwindcss";
+
+@theme {
+
+  --color-background: #FEF7FF;
+  --color-surface: #FFFFFF;
+  --color-border: #79747E;
+  --color-ink: #1D192B;
+  --color-ink-muted: #49454F;
+  --color-accent: #6750A4;
+  --color-error: #B3261E;
+  --color-row-hover: #F7F2FA;
+
+  --font-sans: "Inter", sans-serif;
+}
